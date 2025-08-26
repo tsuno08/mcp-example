@@ -1,11 +1,8 @@
 {
-  "name": "date-mcp",
+  "name": "mcp-example",
   "version": "1.0.0",
   "description": "",
   "type": "module",
-  "bin": {
-    "date": "./build/index.js"
-  },
   "scripts": {
     "build": "tsc && chmod 755 build/index.js"
   },
@@ -17,11 +14,12 @@
   "license": "ISC",
   "packageManager": "pnpm@10.7.1",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.9.0",
-    "zod": "^3.24.2"
+    "@modelcontextprotocol/sdk": "^1.17.4",
+    "zod": "^4.1.3"
   },
   "devDependencies": {
-    "@types/node": "^22.14.0",
-    "typescript": "^5.8.3"
+    "@biomejs/biome": "^2.2.2",
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
   }
 }
