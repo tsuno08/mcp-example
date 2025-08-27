@@ -1,7 +1,6 @@
-
-import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
+import * as fs from "node:fs";
+import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
-import * as fs from "fs";
 
 export function registerSummarizeFile(server: McpServer) {
   server.registerTool(
@@ -37,12 +36,12 @@ export function registerSummarizeFile(server: McpServer) {
             },
           ],
         };
-      } catch (error: any) {
+      } catch (error) {
         return {
           content: [
             {
               type: "text",
-              text: `Error reading file: ${error.message}`,
+              text: `Error reading file: ${error}`,
             },
           ],
         };
